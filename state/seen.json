@@ -6591,7 +6591,14 @@
     "url:https://djinni.co/jobs/860311-senior-compiler-engineer",
     "url:https://djinni.co/jobs/860310-senior-salesforce-developer-workato",
     "url:https://djinni.co/jobs/756189-pcb-designer",
-    "url:https://djinni.co/jobs/736741-expense-accountant"
+    "url:https://djinni.co/jobs/736741-expense-accountant",
+    "url:https://djinni.co/jobs/855576-middle-hardware-engineer-pcb-design",
+    "url:https://djinni.co/jobs/855626-junior-python-automation-qa-engineer",
+    "url:https://djinni.co/jobs/599316-junior-technical-support-engineer-slovakia",
+    "url:https://djinni.co/jobs/656638-middle-senior-technical-support-engineer-slov",
+    "url:https://djinni.co/jobs/652327-network-engineer",
+    "url:https://djinni.co/jobs/855840-process-engineer-iq-team",
+    "url:https://djinni.co/jobs/829649-upwork-lead-generation-specialist"
   ],
   "baselined": [
     "SoftServe",
@@ -6626,7 +6633,7 @@
     "Namecheap": 0,
     "NIX": 0,
     "Wix": 0,
-    "GlobalLogic": 0,
+    "GlobalLogic": 1,
     "Boosta": 0,
     "Gen.Tech": 0,
     "Ciklum": 0
