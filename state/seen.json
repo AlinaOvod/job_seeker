@@ -6626,7 +6626,11 @@
     "url:https://djinni.co/jobs/853876-forward-deployed-engineer-for-medtech-irc3048",
     "url:https://djinni.co/jobs/850936-copywriter",
     "url:https://djinni.co/jobs/852927-growth-product-manager",
-    "url:https://djinni.co/jobs/808649-product-manager-farm-management-system-fms"
+    "url:https://djinni.co/jobs/808649-product-manager-farm-management-system-fms",
+    "url:https://djinni.co/jobs/855551-compliance-team-lead",
+    "url:https://djinni.co/jobs/749028-system-administrator-it-helpdesk",
+    "url:https://djinni.co/jobs/855629-account-manager",
+    "url:https://djinni.co/jobs/860317-content-manager"
   ],
   "baselined": [
     "SoftServe",
@@ -6661,7 +6665,7 @@
     "Namecheap": 0,
     "NIX": 0,
     "Wix": 0,
-    "GlobalLogic": 0,
+    "GlobalLogic": 1,
     "Boosta": 0,
     "Gen.Tech": 0,
     "Ciklum": 0
