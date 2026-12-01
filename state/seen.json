@@ -6962,7 +6962,13 @@
     "url:https://djinni.co/jobs/852260-finansovii-direktor-cfo",
     "url:https://djinni.co/jobs/850517-osint-analitik-spetsialist-z-perevirki-person",
     "url:https://djinni.co/jobs/860526-pcb-design-engineer",
-    "url:https://djinni.co/jobs/860525-middle-net-full-stack-engineer-with-react-611"
+    "url:https://djinni.co/jobs/860525-middle-net-full-stack-engineer-with-react-611",
+    "url:https://djinni.co/jobs/858630-senior-affiliate-manager",
+    "url:https://djinni.co/jobs/860530-video-content-creator",
+    "url:https://djinni.co/jobs/847306-senior-pcb-designer",
+    "url:https://djinni.co/jobs/860529-inzhener-konstruktor-catia-v5",
+    "url:https://djinni.co/jobs/860528-npi-manufacturing-engineer",
+    "url:https://djinni.co/jobs/860527-key-account-executive"
   ],
   "baselined": [
     "SoftServe",
@@ -6988,7 +6994,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 0,
+    "Ajax Systems": 1,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
