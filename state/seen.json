@@ -7208,7 +7208,14 @@
     "url:https://djinni.co/jobs/849634-sales-development-representative-sdr",
     "url:https://djinni.co/jobs/855944-upwork-sales-development-specialist",
     "url:https://djinni.co/jobs/860658-data-analyst-data-scientist",
-    "url:https://djinni.co/jobs/860659-junior-project-manager"
+    "url:https://djinni.co/jobs/860659-junior-project-manager",
+    "url:https://djinni.co/jobs/773306-2d-animator",
+    "url:https://djinni.co/jobs/795942-2d-artist",
+    "url:https://djinni.co/jobs/741402-art-director-art-lead-social-casino-",
+    "url:https://djinni.co/jobs/751258-unity-developer-senior-lead",
+    "url:https://djinni.co/jobs/806728-unity-developer-social-casino",
+    "url:https://djinni.co/jobs/860672-lead-automation-qc-java",
+    "url:https://djinni.co/jobs/860670-corporate-relations-manager"
   ],
   "baselined": [
     "SoftServe",
@@ -7234,7 +7241,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 0,
+    "Ajax Systems": 1,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
