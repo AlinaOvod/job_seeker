@@ -7520,7 +7520,8 @@
     "url:https://djinni.co/jobs/860857-senior-targetologist-white-hat",
     "url:https://djinni.co/jobs/860856-it-systems-and-cybersecurity-consultant-advis",
     "url:https://djinni.co/jobs/860855-inzhener-z-aerodinamiki-u-produktovu-kompanii",
-    "url:https://jobs.dou.ua/companies/uforce/vacancies/381775"
+    "url:https://jobs.dou.ua/companies/uforce/vacancies/381775",
+    "url:https://djinni.co/jobs/860860-head-of-finance"
   ],
   "baselined": [
     "SoftServe",
@@ -7556,7 +7557,7 @@
     "NIX": 0,
     "Wix": 0,
     "GlobalLogic": 0,
-    "Boosta": 1,
+    "Boosta": 0,
     "Gen.Tech": 0,
     "Ciklum": 0
   }
