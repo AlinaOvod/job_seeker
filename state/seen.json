@@ -7290,7 +7290,10 @@
     "url:https://djinni.co/jobs/860719-engineering-program-manager-miltech",
     "url:https://djinni.co/jobs/858932-senior-devsecops-infrastructure-security-engi",
     "url:https://djinni.co/jobs/858959-senior-it-security-engineer",
-    "url:https://jobs.smartrecruiters.com/wix2/744000164737889"
+    "url:https://jobs.smartrecruiters.com/wix2/744000164737889",
+    "url:https://djinni.co/jobs/860722-admin-control-traffic-department-administrato",
+    "url:https://djinni.co/jobs/860721-business-analyst-french-language",
+    "url:https://djinni.co/jobs/853874-talent-acquisition-sales-representative-train"
   ],
   "baselined": [
     "SoftServe",
@@ -7325,7 +7328,7 @@
     "Namecheap": 0,
     "NIX": 0,
     "Wix": 0,
-    "GlobalLogic": 0,
+    "GlobalLogic": 1,
     "Boosta": 0,
     "Gen.Tech": 0,
     "Ciklum": 0
