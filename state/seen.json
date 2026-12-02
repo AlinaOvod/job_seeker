@@ -7336,7 +7336,15 @@
     "url:https://djinni.co/jobs/860740-forward-deployed-engineer",
     "url:https://djinni.co/jobs/860738-farmer-akauntiv",
     "url:https://djinni.co/jobs/860737-farmer-fb",
-    "url:https://job-boards.eu.greenhouse.io/boosta/jobs/5055117101"
+    "url:https://job-boards.eu.greenhouse.io/boosta/jobs/5055117101",
+    "url:https://djinni.co/jobs/860748-senior-net-engineer-graph-database",
+    "url:https://djinni.co/jobs/860745-senior-data-engineer-data-analyst",
+    "url:https://djinni.co/jobs/860747-domain-drop-hunter",
+    "url:https://djinni.co/jobs/855935-senior-python-developer-test-vacancy",
+    "url:https://djinni.co/jobs/860746-head-of-vip-crypto-casino",
+    "url:https://djinni.co/jobs/653788-outreach-spetsialist",
+    "url:https://djinni.co/jobs/860744-software-engineering-lead",
+    "url:https://djinni.co/jobs/860743-cfo-head-of-finance-finance-director"
   ],
   "baselined": [
     "SoftServe",
@@ -7362,7 +7370,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 1,
+    "Ajax Systems": 0,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
