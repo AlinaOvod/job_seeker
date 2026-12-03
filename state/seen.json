@@ -7572,7 +7572,11 @@
     "url:https://djinni.co/jobs/845169-solidworks",
     "url:https://djinni.co/jobs/845234-project-management-for-defence",
     "url:https://djinni.co/jobs/860875-poster-operations-manager",
-    "url:https://dou.ua/calendar/58841"
+    "url:https://dou.ua/calendar/58841",
+    "url:https://djinni.co/jobs/852447-ppc-specialist-meta-google",
+    "url:https://djinni.co/jobs/860885-embedded-linux-software-engineer-middle-senio",
+    "url:https://djinni.co/jobs/850149-smm-kopiraiter",
+    "url:https://gen-tech.breezy.hr/p/c638c2a3143d-payment-operations-specialist-justdone"
   ],
   "baselined": [
     "SoftServe",
@@ -7607,7 +7611,7 @@
     "Namecheap": 0,
     "NIX": 0,
     "Wix": 0,
-    "GlobalLogic": 0,
+    "GlobalLogic": 1,
     "Boosta": 0,
     "Gen.Tech": 0,
     "Ciklum": 0
