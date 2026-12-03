@@ -7819,7 +7819,13 @@
     "url:https://ialmme.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/5295",
     "url:https://jobs.dou.ua/companies/come-back-agency/vacancies/381918",
     "url:https://djinni.co/jobs/861046-senior-software-engineer-data-catalog",
-    "url:https://djinni.co/jobs/861045-senior-python-api-engineer-fastapi-openapi"
+    "url:https://djinni.co/jobs/861045-senior-python-api-engineer-fastapi-openapi",
+    "url:https://djinni.co/jobs/861053-head-of-ai-dating-b2c",
+    "url:https://djinni.co/jobs/861052-head-of-ai-ml-recommendations-llm-b2c-product",
+    "url:https://djinni.co/jobs/861051-lead-data-scientist-llm-nlp",
+    "url:https://djinni.co/jobs/861050-data-engineering-manager-uae-hours",
+    "url:https://djinni.co/jobs/861049-ai-machine-learning-engineer-genai-python-aws",
+    "url:https://djinni.co/jobs/861048-business-development-manager-igaming"
   ],
   "baselined": [
     "SoftServe",
@@ -7845,7 +7851,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 1,
+    "Ajax Systems": 0,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
