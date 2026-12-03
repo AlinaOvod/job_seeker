@@ -7783,7 +7783,13 @@
     "url:https://djinni.co/jobs/861025-senior-devsecops-engineer-azure-net",
     "url:https://djinni.co/jobs/861024-business-analyst",
     "url:https://djinni.co/jobs/861023-senior-devsecops-engineer-azure-net",
-    "url:https://jobs.lever.co/ajax/1bb8d6ea-a121-47b0-a80d-84ffe82a7685"
+    "url:https://jobs.lever.co/ajax/1bb8d6ea-a121-47b0-a80d-84ffe82a7685",
+    "url:https://djinni.co/jobs/861027-cfo-head-of-finance",
+    "url:https://djinni.co/jobs/761022-junior-devops-system-engineer",
+    "url:https://djinni.co/jobs/766750-junior-devops-system-monitoring-engineer",
+    "url:https://djinni.co/jobs/757439-junior-devops-system-engineer",
+    "url:https://djinni.co/jobs/766751-junior-devops-system-monitoring-engineer",
+    "url:https://djinni.co/jobs/861026-senior-devsecops-engineer-azure-net"
   ],
   "baselined": [
     "SoftServe",
@@ -7809,7 +7815,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 0,
+    "Ajax Systems": 1,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
