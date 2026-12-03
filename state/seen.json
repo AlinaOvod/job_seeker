@@ -7707,7 +7707,13 @@
     "url:https://djinni.co/jobs/860969-rekruter-na-proiektnu-robotu-masovii-pidbir",
     "url:https://djinni.co/jobs/860970-marketing-manager",
     "url:https://djinni.co/jobs/860967-user-acquisition-manager",
-    "url:https://career.upstars.com/jobs/8836512-service-platform-development-manager"
+    "url:https://career.upstars.com/jobs/8836512-service-platform-development-manager",
+    "url:https://djinni.co/jobs/852007-business-analyst",
+    "url:https://djinni.co/jobs/860974-turkish-proofreader-freelance",
+    "url:https://djinni.co/jobs/860975-ai-engineer-ai-product-engineer",
+    "url:https://djinni.co/jobs/763394-team-lead-c-developer-vms",
+    "url:https://djinni.co/jobs/856055-customer-support-vip",
+    "url:https://djinni.co/jobs/860973-lead-automation-qc-java"
   ],
   "baselined": [
     "SoftServe",
@@ -7733,7 +7739,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 1,
+    "Ajax Systems": 0,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
