@@ -7856,7 +7856,13 @@
     "url:https://djinni.co/jobs/843025-npi-dfm-engineer",
     "url:https://djinni.co/jobs/793413-senior-graphic-designer",
     "url:https://djinni.co/jobs/829103-it-support-specialist",
-    "url:https://djinni.co/jobs/850335-customer-support-specialist"
+    "url:https://djinni.co/jobs/850335-customer-support-specialist",
+    "url:https://djinni.co/jobs/861074-it-support-coordinator",
+    "url:https://djinni.co/jobs/848786-customer-success-lead",
+    "url:https://djinni.co/jobs/856378-sales-manager",
+    "url:https://djinni.co/jobs/861073-it-local-support",
+    "url:https://djinni.co/jobs/861072-mechatronic-engineer",
+    "url:https://djinni.co/jobs/846022-creative-marketing-manager-cybersecurity"
   ],
   "baselined": [
     "SoftServe",
@@ -7891,7 +7897,7 @@
     "Namecheap": 0,
     "NIX": 0,
     "Wix": 0,
-    "GlobalLogic": 0,
+    "GlobalLogic": 1,
     "Boosta": 0,
     "Gen.Tech": 0,
     "Ciklum": 0
