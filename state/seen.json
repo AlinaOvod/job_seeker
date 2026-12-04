@@ -7862,7 +7862,10 @@
     "url:https://djinni.co/jobs/856378-sales-manager",
     "url:https://djinni.co/jobs/861073-it-local-support",
     "url:https://djinni.co/jobs/861072-mechatronic-engineer",
-    "url:https://djinni.co/jobs/846022-creative-marketing-manager-cybersecurity"
+    "url:https://djinni.co/jobs/846022-creative-marketing-manager-cybersecurity",
+    "url:https://djinni.co/jobs/861077-senior-data-scientist-llm",
+    "url:https://djinni.co/jobs/861076-product-marketing-manager-b2b-saas",
+    "url:https://djinni.co/jobs/851780-trading-monitoring-specialist"
   ],
   "baselined": [
     "SoftServe",
@@ -7897,7 +7900,7 @@
     "Namecheap": 0,
     "NIX": 0,
     "Wix": 0,
-    "GlobalLogic": 1,
+    "GlobalLogic": 0,
     "Boosta": 0,
     "Gen.Tech": 0,
     "Ciklum": 0
