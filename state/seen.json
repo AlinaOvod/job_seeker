@@ -8136,7 +8136,8 @@
     "url:https://djinni.co/jobs/861229-farmer-facebook",
     "url:https://djinni.co/jobs/861228-support-manager-farmer",
     "url:https://djinni.co/jobs/845543-smm-content-manager",
-    "url:https://djinni.co/jobs/861232-ai-product-engineer"
+    "url:https://djinni.co/jobs/861232-ai-product-engineer",
+    "url:https://djinni.co/jobs/861233-ai-forward-deployed-engineer"
   ],
   "baselined": [
     "SoftServe",
@@ -8168,7 +8169,7 @@
     "Upstars": 0,
     "YouScan": 0,
     "BetterMe": 0,
-    "Namecheap": 0,
+    "Namecheap": 1,
     "NIX": 0,
     "Wix": 0,
     "GlobalLogic": 0,
