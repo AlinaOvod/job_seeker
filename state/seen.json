@@ -8228,7 +8228,13 @@
     "url:https://djinni.co/jobs/808581-product-designer",
     "url:https://djinni.co/jobs/861273-senior-software-engineer-data-catalog-and-ing",
     "url:https://djinni.co/jobs/856589-embedded-firmware-engineer-c",
-    "url:https://career.upstars.com/jobs/8836512-junior-service-platform-development-specialist"
+    "url:https://career.upstars.com/jobs/8836512-junior-service-platform-development-specialist",
+    "url:https://djinni.co/jobs/855107-head-of-it",
+    "url:https://djinni.co/jobs/861284-key-account-manager",
+    "url:https://djinni.co/jobs/856675-aqa-test-engineer-python-irc307991",
+    "url:https://djinni.co/jobs/861282-vp-of-information-and-cybersecurity",
+    "url:https://djinni.co/jobs/821848-data-center-technician",
+    "url:https://djinni.co/jobs/861280-senior-c-net-engineer-full-stack"
   ],
   "baselined": [
     "SoftServe",
@@ -8254,7 +8260,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 0,
+    "Ajax Systems": 1,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
