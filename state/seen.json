@@ -8548,7 +8548,8 @@
     "url:https://djinni.co/jobs/850887-kerivnik-pidviddilu-rekrutingu-napriam-rnd",
     "url:https://djinni.co/jobs/850888-kerivnik-pidviddilu-rekrutingu-korporativnii-",
     "url:https://djinni.co/jobs/861484-head-of-retention-igaming",
-    "url:https://djinni.co/jobs/861483-technical-integrator"
+    "url:https://djinni.co/jobs/861483-technical-integrator",
+    "url:https://djinni.co/jobs/861486-inzhener-tekhnichnoyi-pidtrimki"
   ],
   "baselined": [
     "SoftServe",
@@ -8583,7 +8584,7 @@
     "Namecheap": 0,
     "NIX": 0,
     "Wix": 0,
-    "GlobalLogic": 0,
+    "GlobalLogic": 1,
     "Boosta": 0,
     "Gen.Tech": 0,
     "Ciklum": 0
