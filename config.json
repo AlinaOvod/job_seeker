@@ -72,11 +72,11 @@
     {
       "type": "email",
       "name": "Пошта",
-      "mailbox": "INBOX",
+      "mailbox": "Job alerts",
       "lookbackDays": 2,
       "filterMode": "excludesOnly",
       "requireLocation": false,
-      "enabled": false,
+      "enabled": true,
       "rules": [
         {
           "name": "LinkedIn",
