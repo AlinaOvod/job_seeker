@@ -9372,7 +9372,12 @@
     "url:https://djinni.co/jobs/842435-business-development-manager-ubt-clipping-tra",
     "url:https://djinni.co/jobs/862045-executive-search-specialist-headhunter-c-leve",
     "url:https://djinni.co/jobs/852682-affiliate-partnership-manager-e-commerce",
-    "url:https://ialmme.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/5332"
+    "url:https://ialmme.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/5332",
+    "url:https://djinni.co/jobs/862048-senior-data-analyst",
+    "url:https://djinni.co/jobs/862047-senior-devops-engineer-database-infrastructur",
+    "url:https://jobs.lever.co/ajax/90e9e36d-1305-4f3c-ba26-89c85c138a25",
+    "url:https://jobs.lever.co/ajax/54044e0d-e65b-4b3b-83f3-924f9e1f8e6a",
+    "url:https://ialmme.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/5316"
   ],
   "baselined": [
     "SoftServe",
@@ -9391,7 +9396,8 @@
     "GlobalLogic",
     "Boosta",
     "Gen.Tech",
-    "Ciklum"
+    "Ciklum",
+    "Пошта"
   ],
   "failures": {
     "Djinni": 0,
@@ -9407,9 +9413,10 @@
     "Namecheap": 0,
     "NIX": 0,
     "Wix": 0,
-    "GlobalLogic": 12,
+    "GlobalLogic": 13,
     "Boosta": 0,
     "Gen.Tech": 0,
-    "Ciklum": 0
+    "Ciklum": 0,
+    "Пошта": 0
   }
 }
