@@ -96,9 +96,15 @@
           "urlTemplate": "https://www.work.ua/jobs/{id}/"
         },
         {
+          "name": "Indeed",
+          "fromContains": "indeed.com",
+          "linkPattern": "indeed\\.com/[^\"\\s<>]*?[?&]jk=([0-9a-f]{16})",
+          "urlTemplate": "https://ua.indeed.com/viewjob?jk={id}"
+        },
+        {
           "name": "Robota.ua",
-          "fromContains": "robota.ua",
-          "linkPattern": "robota\\.ua/(?:[a-z]{2}/)?company\\d+/vacancy(\\d+)"
+          "fromContains": "rabota.ua",
+          "linkPattern": "r[ao]bota\\.ua/(?:[a-z]{2}/)?company\\d+/vacancy(\\d+)"
         },
         {
           "name": "jobs.ua",

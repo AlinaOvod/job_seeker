@@ -94,6 +94,28 @@ test("Work.ua: українська й англійська версії пос�
   assert.equal(items[0].url, "https://www.work.ua/jobs/4763471/");
 });
 
+test("Indeed: id з параметра jk, у тому числі всередині трекінг-редіректу (синтетичний лист)", () => {
+  const indeed: EmailRule = {
+    name: "Indeed",
+    fromContains: "indeed.com",
+    linkPattern: "indeed\\.com/[^\"\\s<>]*?[?&]jk=([0-9a-f]{16})",
+    urlTemplate: "https://ua.indeed.com/viewjob?jk={id}",
+  };
+  const html = `
+    <a href="https://ua.indeed.com/rc/clk/dl?jk=0123456789abcdef&amp;from=ja&amp;tk=x">Frontend Developer</a>
+    <div>Acme · Київ</div>
+    <a href="https://cts.indeed.com/v3/click?u=https%3A%2F%2Fua.indeed.com%2Fviewjob%3Fjk%3Dfedcba9876543210%26from%3Dja">React Developer</a>
+    <a href="https://ua.indeed.com/jobs?q=frontend">Переглянути всі вакансії</a>`;
+  const items = extractVacancies(html, indeed, "s", received);
+  assert.deepEqual(
+    items.map((i) => [i.id, i.title, i.url]),
+    [
+      ["0123456789abcdef", "Frontend Developer", "https://ua.indeed.com/viewjob?jk=0123456789abcdef"],
+      ["fedcba9876543210", "React Developer", "https://ua.indeed.com/viewjob?jk=fedcba9876543210"],
+    ],
+  );
+});
+
 test("лист без підходящих посилань дає порожній результат", () => {
   assert.deepEqual(extractVacancies("<p>Привіт!</p>", linkedin, "s", received), []);
   assert.deepEqual(extractVacancies("", linkedin, "s", received), []);
