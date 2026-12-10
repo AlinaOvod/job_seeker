@@ -9313,7 +9313,10 @@
     "url:https://djinni.co/jobs/855527-customer-support-manager-igaming",
     "url:https://djinni.co/jobs/862002-devops-engineer",
     "url:https://djinni.co/jobs/861999-middle-senior-media-buyer",
-    "url:https://djinni.co/jobs/861127-2d-animator-spine"
+    "url:https://djinni.co/jobs/861127-2d-animator-spine",
+    "url:https://djinni.co/jobs/862011-middle-ai-ml-engineer",
+    "url:https://djinni.co/jobs/862012-middle-project-manager-it",
+    "url:https://djinni.co/jobs/862010-customer-support-specialist-fintech"
   ],
   "baselined": [
     "SoftServe",
@@ -9348,7 +9351,7 @@
     "Namecheap": 0,
     "NIX": 0,
     "Wix": 0,
-    "GlobalLogic": 0,
+    "GlobalLogic": 1,
     "Boosta": 0,
     "Gen.Tech": 0,
     "Ciklum": 0
