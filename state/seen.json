@@ -9821,7 +9821,13 @@
     "tg:Job_IT_Junior/10904",
     "url:https://djinni.co/jobs/862341-senior-cost-accountant-golovnii-bukhgalter",
     "url:https://djinni.co/jobs/857414-compliance-specialist",
-    "url:https://djinni.co/jobs/862338-affiliate-bd-manager"
+    "url:https://djinni.co/jobs/862338-affiliate-bd-manager",
+    "url:https://djinni.co/jobs/862345-system-integration-engineer",
+    "url:https://djinni.co/jobs/862343-rf-engineer",
+    "url:https://djinni.co/jobs/862344-seo-specialist",
+    "url:https://djinni.co/jobs/798700-creative-motion-designer-self-improvement-app",
+    "url:https://djinni.co/jobs/846077-premium-support-agent",
+    "url:https://djinni.co/jobs/862342-marketplace-operations-manager-aws"
   ],
   "baselined": [
     "SoftServe",
@@ -9848,7 +9854,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 0,
+    "Ajax Systems": 1,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
