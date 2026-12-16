@@ -10393,7 +10393,17 @@
     "url:https://djinni.co/jobs/857417-rozrobnik-algoritmiv-navigatsiyi-ta-kartograf",
     "url:https://jobs.lever.co/ajax/c40fd58f-94d7-4348-9b59-036e5ce65fa4",
     "url:https://ialmme.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/4090",
-    "url:https://djinni.co/jobs/862676-full-stack-engineer"
+    "url:https://djinni.co/jobs/862676-full-stack-engineer",
+    "url:https://djinni.co/jobs/862746-junior-system-administrator",
+    "url:https://djinni.co/jobs/846330-media-buyer-facebook-zzz-ai-dating",
+    "url:https://djinni.co/jobs/862745-junior-project-manager",
+    "url:https://djinni.co/jobs/862744-customer-support-specialist-english-french",
+    "url:https://djinni.co/jobs/862743-lead-generation-specialist-b2b-outbound-linke",
+    "url:https://djinni.co/jobs/862742-technical-support-specialist-english-french",
+    "url:https://djinni.co/jobs/862741-head-of-sales-igaming",
+    "url:https://djinni.co/jobs/862740-sales-manager-v-produktovu-kompaniiu",
+    "url:https://djinni.co/jobs/860200-qa-director-miltech",
+    "url:https://career.upstars.com/jobs/8884502-senior-product-owner"
   ],
   "baselined": [
     "SoftServe",
@@ -10418,7 +10428,7 @@
   "failures": {
     "Djinni": 0,
     "DOU Front End": 0,
-    "DOU Node.js": 0,
+    "DOU Node.js": 1,
     "SoftServe": 1,
     "Ajax Systems": 0,
     "TG: Don't Panic Junior IT Jobs": 0,
