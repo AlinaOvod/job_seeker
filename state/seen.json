@@ -10306,7 +10306,9 @@
     "url:https://linkedin.com/jobs/view/4494333543",
     "url:https://djinni.co/jobs/862681-front-end-developer-vue-js",
     "url:https://djinni.co/jobs/838168-customer-support-representative-hospitality-g",
-    "url:https://djinni.co/jobs/862683-data-scientist"
+    "url:https://djinni.co/jobs/862683-data-scientist",
+    "url:https://djinni.co/jobs/836379-head-of-security-operations-center-head-of-so",
+    "url:https://djinni.co/jobs/862685-senior-php-developer-yii2-devops"
   ],
   "baselined": [
     "SoftServe",
@@ -10330,8 +10332,8 @@
   ],
   "failures": {
     "Djinni": 0,
-    "DOU Front End": 0,
-    "DOU Node.js": 0,
+    "DOU Front End": 1,
+    "DOU Node.js": 1,
     "SoftServe": 1,
     "Ajax Systems": 0,
     "TG: Don't Panic Junior IT Jobs": 0,
