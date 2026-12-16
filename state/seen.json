@@ -10481,7 +10481,11 @@
     "url:https://djinni.co/jobs/862802-senior-lead-net-react-full-stack-engineer",
     "url:https://djinni.co/jobs/862674-gm-operations-and-recruitment-specialist",
     "url:https://djinni.co/jobs/862803-technical-business-operations-manager",
-    "url:https://job-boards.eu.greenhouse.io/boosta/jobs/5078445101"
+    "url:https://job-boards.eu.greenhouse.io/boosta/jobs/5078445101",
+    "url:https://djinni.co/jobs/862807-growth-marketing-manager-social-engagement-an",
+    "url:https://djinni.co/jobs/862806-technical-product-manager-mobile-apps-ai-nati",
+    "url:https://djinni.co/jobs/862804-ai-engineer",
+    "url:https://djinni.co/jobs/862805-full-stack-developer-ai-native"
   ],
   "baselined": [
     "SoftServe",
@@ -10508,7 +10512,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 0,
+    "Ajax Systems": 1,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
