@@ -10464,7 +10464,11 @@
     "url:https://djinni.co/jobs/862790-payment-manager-igaming",
     "url:https://djinni.co/jobs/862789-head-of-grc-compliance-practice-lead",
     "url:https://djinni.co/jobs/862788-qa-engineer",
-    "url:https://djinni.co/jobs/862787-junior-research-specialist-outreach"
+    "url:https://djinni.co/jobs/862787-junior-research-specialist-outreach",
+    "url:https://djinni.co/jobs/862793-pcb-design",
+    "url:https://djinni.co/jobs/862792-python-developer-middle",
+    "url:https://djinni.co/jobs/862791-business-development-manager",
+    "url:https://jobs.ashbyhq.com/universe/b62f55a5-4e84-4927-a152-af21cf575c10"
   ],
   "baselined": [
     "SoftServe",
@@ -10491,7 +10495,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 0,
+    "Ajax Systems": 1,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
