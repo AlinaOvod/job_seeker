@@ -10934,7 +10934,13 @@
     "url:https://linkedin.com/jobs/view/4503475881",
     "url:https://linkedin.com/jobs/view/4478578538",
     "url:https://linkedin.com/jobs/view/4502001572",
-    "url:https://djinni.co/jobs/863116-qa-manual"
+    "url:https://djinni.co/jobs/863116-qa-manual",
+    "url:https://learnenglish.britishcouncil.org/free-resources/writing/c1/email-request",
+    "url:https://nohello.net/en",
+    "url:https://developers.google.com/tech-writing/one",
+    "url:https://bugzilla.mozilla.org/page.cgi",
+    "url:https://docs.github.com/en/pull-requests/concepts/helping-others-review-your-changes",
+    "url:https://learn.microsoft.com/windows/uwp/design/style/writing-style"
   ],
   "baselined": [
     "SoftServe",
@@ -10973,7 +10979,7 @@
     "GlobalLogic": 13,
     "Boosta": 0,
     "Gen.Tech": 0,
-    "Ciklum": 0,
+    "Ciklum": 1,
     "Пошта": 0
   }
 }
