@@ -11117,7 +11117,8 @@
     "url:https://djinni.co/jobs/863245-senior-java-full-stack-developer",
     "url:https://djinni.co/jobs/863244-inzhener-konstruktor-catia-v5",
     "url:https://djinni.co/jobs/863243-senior-affiliate-acquisition-manager-tier-1-g",
-    "url:https://djinni.co/jobs/863231-campaign-manager-and-sdr"
+    "url:https://djinni.co/jobs/863231-campaign-manager-and-sdr",
+    "url:https://djinni.co/jobs/863246-senior-devops-engineer-aws"
   ],
   "baselined": [
     "SoftServe",
@@ -11144,7 +11145,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 1,
+    "Ajax Systems": 0,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
