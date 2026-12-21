@@ -11109,7 +11109,11 @@
     "url:https://djinni.co/jobs/863235-methodology-manager",
     "url:https://djinni.co/jobs/863234-senior-fullstack-net-engineer",
     "url:https://djinni.co/jobs/863233-hardware-engineer-inzhener-mekhanik-konstrukt",
-    "url:https://djinni.co/jobs/863232-hardware-engineer-inzhener-z-rozrobki-elektro"
+    "url:https://djinni.co/jobs/863232-hardware-engineer-inzhener-z-rozrobki-elektro",
+    "url:https://djinni.co/jobs/854529-lead-generation-manager",
+    "url:https://djinni.co/jobs/847918-middle-business-development-manager",
+    "url:https://djinni.co/jobs/863199-junior-general-qa-engineer",
+    "url:https://djinni.co/jobs/863242-vip-account-manager-german-speaking"
   ],
   "baselined": [
     "SoftServe",
@@ -11133,8 +11137,8 @@
   ],
   "failures": {
     "Djinni": 0,
-    "DOU Front End": 1,
-    "DOU Node.js": 1,
+    "DOU Front End": 0,
+    "DOU Node.js": 0,
     "SoftServe": 1,
     "Ajax Systems": 0,
     "TG: Don't Panic Junior IT Jobs": 0,
