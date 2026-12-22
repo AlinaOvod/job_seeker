@@ -11285,7 +11285,10 @@
     "url:https://dou.ua/forums/topic/64212",
     "url:https://dou.ua/forums/topic/64249",
     "url:https://djinni.co/jobs/863360-qa-engineer-manual-functional",
-    "url:https://linkedin.com/jobs/view/4504812984"
+    "url:https://linkedin.com/jobs/view/4504812984",
+    "url:https://djinni.co/jobs/863362-creative-director",
+    "url:https://djinni.co/jobs/863361-senior-autonomy-systems-integration-engineer",
+    "url:https://job-boards.eu.greenhouse.io/boosta/jobs/5082879101"
   ],
   "baselined": [
     "SoftServe",
@@ -11312,7 +11315,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 1,
+    "Ajax Systems": 0,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
