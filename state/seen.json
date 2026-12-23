@@ -11495,7 +11495,11 @@
     "url:https://djinni.co/jobs/863523-senior-devops-engineer",
     "url:https://djinni.co/jobs/863521-junior-project-soordinator",
     "url:https://djinni.co/jobs/863522-seo-team-lead",
-    "url:https://job-boards.eu.greenhouse.io/boosta/jobs/5087179101"
+    "url:https://job-boards.eu.greenhouse.io/boosta/jobs/5087179101",
+    "url:https://djinni.co/jobs/863500-strong-junior-python-developer",
+    "url:https://djinni.co/jobs/863525-head-of-vip-crypto-casino",
+    "url:https://djinni.co/jobs/862739-snapchat-media-buyer",
+    "url:https://djinni.co/jobs/856917-intern-full-stack-engineer-react-node"
   ],
   "baselined": [
     "SoftServe",
@@ -11522,7 +11526,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 0,
+    "Ajax Systems": 1,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
