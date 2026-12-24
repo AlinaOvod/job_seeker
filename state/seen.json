@@ -11703,7 +11703,13 @@
     "url:https://djinni.co/jobs/863652-senior-ios-developer",
     "url:https://djinni.co/jobs/863651-senior-android-developer",
     "url:https://djinni.co/jobs/856574-hardware-tech-lead-lead-electronics-engineer",
-    "url:https://jobs.smartrecruiters.com/wix2/744000168896559"
+    "url:https://jobs.smartrecruiters.com/wix2/744000168896559",
+    "url:https://djinni.co/jobs/863657-b2b-menedzher-z-prodazhu-import-rinok-kitaiu",
+    "url:https://djinni.co/jobs/863655-senior-python-ai-backend-runtime-engineer",
+    "url:https://djinni.co/jobs/863654-b2b-marketing-specialist-senior",
+    "url:https://djinni.co/jobs/863653-senior-devops-engineer",
+    "url:https://jobs.lever.co/ajax/0596cf7d-00e9-44ec-b6cc-8c0298c3a5ca",
+    "url:https://jobs.lever.co/ajax/fe607540-08af-438c-b303-3cddc2606b31"
   ],
   "baselined": [
     "SoftServe",
@@ -11730,7 +11736,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 1,
+    "Ajax Systems": 0,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
