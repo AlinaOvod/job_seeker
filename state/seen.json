@@ -11699,7 +11699,11 @@
     "url:https://djinni.co/jobs/853254-embedded-quality-lead-of-manufacturing",
     "url:https://djinni.co/jobs/863649-media-buying-igaming-latam",
     "url:https://djinni.co/jobs/863650-senior-go-developer",
-    "url:https://djinni.co/jobs/863648-crm-manager-i-gaming"
+    "url:https://djinni.co/jobs/863648-crm-manager-i-gaming",
+    "url:https://djinni.co/jobs/863652-senior-ios-developer",
+    "url:https://djinni.co/jobs/863651-senior-android-developer",
+    "url:https://djinni.co/jobs/856574-hardware-tech-lead-lead-electronics-engineer",
+    "url:https://jobs.smartrecruiters.com/wix2/744000168896559"
   ],
   "baselined": [
     "SoftServe",
@@ -11726,7 +11730,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 0,
+    "Ajax Systems": 1,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
