@@ -12095,7 +12095,12 @@
     "url:https://djinni.co/jobs/863924-product-engineer-backend-first",
     "url:https://djinni.co/jobs/844864-ops-devops-engineer",
     "url:https://jobs.dou.ua/companies/universe/vacancies/383887",
-    "url:https://jobs.ashbyhq.com/universe/1315c0e8-bafe-4f4e-8eb6-8aeec21532c5"
+    "url:https://jobs.ashbyhq.com/universe/1315c0e8-bafe-4f4e-8eb6-8aeec21532c5",
+    "url:https://djinni.co/jobs/863931-qa-engineer-automation-manual-api",
+    "url:https://djinni.co/jobs/863930-qa-engineer-manual-api-automation",
+    "url:https://djinni.co/jobs/863929-qa-director",
+    "url:https://djinni.co/jobs/863882-qa-engineer-internship",
+    "url:https://jobs.smartrecruiters.com/wix2/744000169243375"
   ],
   "baselined": [
     "SoftServe",
@@ -12132,7 +12137,7 @@
     "NIX": 0,
     "Wix": 0,
     "GlobalLogic": 13,
-    "Boosta": 0,
+    "Boosta": 1,
     "Gen.Tech": 0,
     "Ciklum": 0,
     "Пошта": 0
