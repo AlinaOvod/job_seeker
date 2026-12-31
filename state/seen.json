@@ -12238,7 +12238,8 @@
     "url:https://djinni.co/jobs/864027-ai-creative-specialist",
     "url:https://djinni.co/jobs/864028-project-coordinator",
     "url:https://djinni.co/jobs/864029-senior-full-stack-developer-code-architect",
-    "url:https://djinni.co/jobs/864031-senior-aws-mlops-engineer"
+    "url:https://djinni.co/jobs/864031-senior-aws-mlops-engineer",
+    "url:https://djinni.co/jobs/864032-junior-acquisition-researcher"
   ],
   "baselined": [
     "SoftServe",
@@ -12265,7 +12266,7 @@
     "DOU Front End": 0,
     "DOU Node.js": 0,
     "SoftServe": 1,
-    "Ajax Systems": 1,
+    "Ajax Systems": 0,
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
