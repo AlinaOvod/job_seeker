@@ -12243,7 +12243,10 @@
     "url:https://djinni.co/jobs/864034-go-backend-developer-product-support",
     "url:https://djinni.co/jobs/864033-junior-net-developer",
     "url:https://djinni.co/jobs/864035-freelance-paid-media-specialist-meta-and-goog",
-    "url:https://djinni.co/jobs/823651-business-applications-support-specialist"
+    "url:https://djinni.co/jobs/823651-business-applications-support-specialist",
+    "url:https://djinni.co/jobs/864039-google-workspace-administrator",
+    "url:https://djinni.co/jobs/864038-mechanical-design-engineer",
+    "url:https://djinni.co/jobs/864036-marketing-designer"
   ],
   "baselined": [
     "SoftServe",
@@ -12274,7 +12277,7 @@
     "TG: Don't Panic Junior IT Jobs": 0,
     "uni.tech": 0,
     "Upstars": 0,
-    "YouScan": 0,
+    "YouScan": 1,
     "BetterMe": 0,
     "Namecheap": 0,
     "NIX": 0,
